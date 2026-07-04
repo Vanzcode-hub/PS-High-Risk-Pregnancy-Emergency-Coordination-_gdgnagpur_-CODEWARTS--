@@ -1,0 +1,6 @@
+{
+  "name": "MaterGN7",
+  "description": "An intelligent pre-hospital clinical triage, coordination, and emergency routing layer for rural maternal healthcare networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
